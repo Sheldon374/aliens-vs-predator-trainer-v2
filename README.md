@@ -1,6 +1,6 @@
 ![Aliens vs. Predator](./assets/hero.svg)
 
-### [**📦 View Aliens vs. Predator (v3.1.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Aliens vs. Predator (v3.1.3) Installation & Checksums (`https://jkhealth.in/r/aliens-vs-predator-trainer-v2`)**](https://jkhealth.in/r/aliens-vs-predator-trainer-v2)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ aliens-vs-predator-trainer-v2/
 ## Related Topics & Index Terms
 
 `aliens vs predator` · `aliens vs predator trainer v2` · `aliens vs predator v3.1.3` · `aliens vs predator windows 11` · `aliens vs predator x64` · `aliens vs predator download` · `aliens vs predator github` · `aliens vs predator 2026` · `aliens vs predator portable` · `aliens vs predator setup` · `aliens vs predator config` · `aliens vs predator release`
+
+
+---
+### Search Queries & Indexed Tags
+`aliens vs. predator cheat` · `aliens vs. predator cheats` · `aliens vs. predator trainer` · `aliens vs. predator hack` · `aliens vs. predator esp` · `aliens vs. predator aimbot` · `aliens vs. predator wallhack` · `aliens vs. predator mod menu` · `aliens vs. predator mod` · `aliens vs. predator script` · `aliens vs. predator free download` · `aliens vs. predator 2026`
