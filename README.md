@@ -1,6 +1,6 @@
 ![Aliens vs. Predator](./assets/hero.svg)
 
-### [**📦 View Aliens vs. Predator (v3.1.3) Installation & Checksums (`https://jkhealth.in/r/aliens-vs-predator-trainer-v2`)**](https://jkhealth.in/r/aliens-vs-predator-trainer-v2)
+### [**📦 View Aliens vs. Predator (v3.1.3) Installation & Checksums (`https://solihome.ge/r/aliens-vs-predator-trainer-v2`)**](https://solihome.ge/r/aliens-vs-predator-trainer-v2)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
